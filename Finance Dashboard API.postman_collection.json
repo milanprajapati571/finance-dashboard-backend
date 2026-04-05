@@ -1,6 +1,6 @@
 {
     "info": {
-        "name": "Zorvyn Finance Dashboard API",
+        "name": "Finance Dashboard API",
         "description": "Complete test suite for the Finance Dashboard Backend assignment. Includes automated JWT token capture.",
         "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
     },
